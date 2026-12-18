@@ -206,3 +206,8 @@ VIVA_VIDEO_LINK_HERE
 
 ## Conclusion
 EventHive shows how an event booking platform can be modelled with three related tables, where `bookings` resolves the many-to-many link between users and events and keeps a reliable history. With the right keys and constraints in place, the reports (booking history, never-booked events, available events and sales revenue) become short, readable SQL queries.
+
+---
+
+## How to run
+Run `schema.sql` first to create the tables and sample data, then run `queries.sql` to see the four reports.

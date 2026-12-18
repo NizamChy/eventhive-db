@@ -86,7 +86,9 @@ Attributes:
 ---
 
 ## ERD
-[EventHive ERD on drawSQL](DRAWSQL_LINK_HERE)
+[EventHive ERD on drawSQL](https://drawsql.app/teams/nizam-chowdhury/diagrams/eventhive)
+
+The drawSQL diagram shows every table, column, data type, PK, FK and default, with crow's-foot connectors (one end = 1, many end = N). drawSQL displays the `role` and `status` value lists as "enum"; in the actual schema they are `VARCHAR` columns with CHECK constraints. Two notes on the canvas list the CHECK and business-rule constraints and label both ends of each relationship (1:N forward, N:1 reverse). The same diagram in Mermaid:
 
 ```mermaid
 erDiagram
